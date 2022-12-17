@@ -4,4 +4,4 @@ This demo project shows how we can integrate combine with MVVM design pattern an
 
 
 
-<img src="https://user-images.githubusercontent.com/11582829/208247361-f83a0f05-98ed-40d6-9f7e-e156d2841255.png" width="200">
+<img src="https://user-images.githubusercontent.com/11582829/208247361-f83a0f05-98ed-40d6-9f7e-e156d2841255.png" width="350">
